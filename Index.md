@@ -1,6 +1,6 @@
 Overview
 
--Metric
+-[Metric](https://github.com/semajrolyat/reveal-scenarios/wiki/Metric)
 
 Experiments
 
