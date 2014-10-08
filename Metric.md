@@ -1,4 +1,4 @@
-We selected energy of the body as the evaluation metric because it quantifies both the change in position and the change in orientation of a body in a single value.  The same metric is compatible with all the described experiments.  The energy metric is designed in such a way as to measure the amount of kinetic energy required to return a body to its initial configuration.
+We selected energy of the body as the evaluation metric because it quantifies both the change in position and the change in orientation of a body in a single value.  The same metric is compatible with all the described experiments.  The energy metric is designed in such a way as to measure the amount of kinetic energy required to return the body to its initial configuration.
 <pre><code>double energy( double mass, 
                Matrix3 inertial_tensor, 
                double dt, 
@@ -56,4 +56,4 @@ The function <code>to_omega</code> converts a Quaternion based change in orienta
 }
 </code></pre>
 
-With regard to the grasping experiments, the initial energy is computed relative to the body's initial position within the grasp with respect to both the left and right fingers.  Each iteration, the energy is computed again using the body's updated position, orientation, linear velocity, and angular velocity w.r.t. both the left and right fingers and then these two left and right values are averaged to compute a single energy value for the body.
+The desired position, desired linear velocity, desired orientation, and desired angular velocity of the body is the position, linear velocity, orientation, and angular velocity respectively of the body with respect to either the left or right gripper in the initial configuration.  Each iteration, the current energy is computed again using the body's updated position, linear velocity, orientation, and angular velocity with respect to both the left and right grippers.  The two energies, w.r.t. the left gripper and w.r.t. the right gripper then are averaged to compute a single energy value for the body.
