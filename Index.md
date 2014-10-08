@@ -1,25 +1,25 @@
 Overview
 
--  Metric
+-Metric
 
 Experiments
 
-Industrial Arm Grasping
+-Industrial Arm Grasping
 
-- Control
+--Control
 
-- Tuned
+--Tuned
 
-- 'Infinite' μ
+--'Infinite' μ
 
-- Primitive\Tessellation Experiments
+--Primitive\Tessellation Experiments
 
-Multiple Block Grasping
+-Multiple Block Grasping
 
-- Control
+--Control
 
-- Tuned
+--Tuned
 
-- 'Infinite' μ
+--'Infinite' μ
 
-- Primitive\Tessellation Experiments
+--Primitive\Tessellation Experiments
