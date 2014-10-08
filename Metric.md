@@ -9,26 +9,33 @@ We selected energy of the body as the evaluation metric because it quantifies bo
                Vector3 current_angvel, 
                Vector3 desired_angvel )
 {
-  Vector3 x = current_pose.pos;           // The current position of the body w.r.t. global frame
-  Vector3 x_star = desired_pose.pos;      // The desired position of the body w.r.t. global frame
-  Vector3 xd = current_linvel;            // The current linear velocity of the body w.r.t. global frame
-  Vector3 xd_star = desired_linvel;       // The desired linear velocity of the body w.r.t. global frame
-  Quaternion q = current_pose.rot;        // The current orientation of the body w.r.t. global frame
-  Quaternion q_star = desired_pose.rot;   // The desired orientation of the body w.r.t. global frame
-  Vector3 thetad = current_angvel;        // The current angular velocity of the body w.r.t. global frame
-  Vector3 thetad_star = desired_angvel;   // The desired angular velocity of the body w.r.t. global frame
-  Matrix3 I = inertial_tensor;            // The inertial tensor of the body w.r.t. body frame
+  // The current position of the body w.r.t. global frame
+  Vector3 x = current_pose.pos;
+  // The desired position of the body w.r.t. global frame
+  Vector3 x_star = desired_pose.pos;
+  // The current linear velocity of the body w.r.t. global frame
+  Vector3 xd = current_linvel;
+  // The desired linear velocity of the body w.r.t. global frame
+  Vector3 xd_star = desired_linvel;
+  // The current orientation of the body w.r.t. global frame
+  Quaternion q = current_pose.rot;
+  // The desired orientation of the body w.r.t. global frame
+  Quaternion q_star = desired_pose.rot;
+  // The current angular velocity of the body w.r.t. global frame
+  Vector3 thetad = current_angvel;
+  // The desired angular velocity of the body w.r.t. global frame
+  Vector3 thetad_star = desired_angvel;
+  // The inertial tensor of the body w.r.t. body frame
+  Matrix3 I = inertial_tensor;
 
-  Quaternion qd = (q_star - q) * (1.0 / dt);              // The current rate of change in orientation
-                                                          // w.r.t. to desired orientation
+  // The current rate of change in orientation w.r.t. to desired orientation
+  Quaternion qd = (q_star - q) * (1.0 / dt);
 
-  Vector3 v = (x_star - x) / dt + (xd_star - xd);         // The linear velocity of the body
-                                                          // w.r.t. the desired position and 
-                                                          // the desired linear velocity
+  // The linear velocity of the body w.r.t. the desired position and the desired linear velocity
+  Vector3 v = (x_star - x) / dt + (xd_star - xd);
 
-  Vector3 omega = to_omega( q, qd ) + (thetad_star - thetad);  // The angular velocity of the body
-                                                               // w.r.t. the desired orientation and 
-                                                               // desired angular velocity 
+  // The angular velocity of the body w.r.t. the desired orientation and desired angular velocity
+  Vector3 omega = to_omega( q, qd ) + (thetad_star - thetad);
 
   //              linear component      +      angular component
   double KE = (0.5 * v.Dot( v ) * mass) + (0.5 * omega.Dot( I * omega ));
