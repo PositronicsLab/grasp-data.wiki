@@ -37,6 +37,7 @@ We selected energy of the body as the evaluation metric because it quantifies bo
   // The angular velocity of the body w.r.t. the desired orientation and desired angular velocity
   Vector3 omega = to_omega( q, qd ) + (thetad_star - thetad);
 
+  // energy =      1/2 * m*v^T*v        +        1/2 * ω^T*I*ω
   //              linear component      +      angular component
   double KE = (0.5 * v.Dot( v ) * mass) + (0.5 * omega.Dot( I * omega ));
 
