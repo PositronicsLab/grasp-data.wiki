@@ -1,4 +1,4 @@
-We selected energy of the body as the evaluation metric because it quantifies both the change in position and the change in orientation of a body in a single value.  The same metric is compatible with all the described experiments.
+We selected energy of the body as the evaluation metric because it quantifies both the change in position and the change in orientation of a body in a single value.  The same metric is compatible with all the described experiments.  The energy metric is designed in such a way as to measure the amount of kinetic energy required to return a body to its initial configuration.
 <pre><code>double energy( double mass, 
                Matrix3 inertial_tensor, 
                double dt, 
