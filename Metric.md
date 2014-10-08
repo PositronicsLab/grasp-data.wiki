@@ -25,7 +25,7 @@ We selected energy of the body as the evaluation metric because it quantifies bo
   Vector3 thetad = current_angvel;
   // The desired angular velocity of the body w.r.t. global frame
   Vector3 thetad_star = desired_angvel;
-  // The inertial tensor of the body w.r.t. body frame
+  // The inertial tensor of the body w.r.t. global frame
   Matrix3 I = inertial_tensor;
 
   // The current rate of change in orientation w.r.t. to desired orientation
