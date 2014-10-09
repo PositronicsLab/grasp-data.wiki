@@ -2,10 +2,10 @@
 
 [Scenario](#scenario)  
 [Experiments](#experiments)  
-[Control](#control)  
-[Tuned](#tuned)  
-['Infinite' μ](#infinitemu)  
-[Primitive/Tessellation](#tessellation)  
+-[Control](#control)  
+-[Tuned](#tuned)  
+-['Infinite' μ](#infinitemu)  
+-[Primitive/Tessellation](#tessellation)  
 
 ==========================
 <a name="scenario" href="#"></a>
