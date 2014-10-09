@@ -2,9 +2,7 @@ Overview
 
 -[Metric](https://github.com/semajrolyat/reveal-scenarios/wiki/Metric)
 
--[Scenarios](https://github.com/semajrolyat/reveal-scenarios/wiki/Scenarios)
-
-Experiments
+[Scenarios](https://github.com/semajrolyat/reveal-scenarios/wiki/Scenarios)
 
 -[Industrial Arm Grasping](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping)
 
