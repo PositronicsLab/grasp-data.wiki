@@ -5,3 +5,21 @@ For the industrial arm scenario, we acquired a model of the UR10 robotic arm fro
 The object to be grasped was modeled as a simple cube with equal dimensions of 100mm. This provided us with a primitive/primitive representation, which we hypothesized would yield more robust grasping than using primitive/mesh or mesh/mesh-based experiments.  For the geometric primitive experiments a collision box was used; for the tessellated mesh experiments, a mesh was generated in BLENDER using the same dimensions as the cube.  The mass of the object to be grasped was set to 1 kg, and its inertial tensor was derived from a box with given dimensions and mass.
 
 The arm controller was designed to move the arm through randomized sinusoidal trajectories for all joints using PD-control.  The amplitude of each sinusoid was tuned to be as large as possible without the arm colliding with either itself or the ground plane.  The prismatic joints controlling the grippers applied 100N of constant force.
+
+------------------------------
+
+Control
+
+------------------------------
+
+Tuned
+
+------------------------------
+
+'Infinite' μ
+
+------------------------------
+
+Primitive\Tessellation Experiments
+
+------------------------------
