@@ -1,6 +1,7 @@
 [Overview](https://github.com/semajrolyat/reveal-scenarios/wiki/Overview)  
 -[Metric](https://github.com/semajrolyat/reveal-scenarios/wiki/Overview#metric)  
 -[Scenarios](https://github.com/semajrolyat/reveal-scenarios/wiki/Overview#scenarios)  
+
 Experiments  
 -[Industrial Arm Grasping](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping)  
 --[Control](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping#control)  
@@ -8,6 +9,7 @@ Experiments
 --['Infinite' μ](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping#infinitemu)  
 --[Primitive\Tessellation Experiments](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping#tessellation)  
 --[Inertial Modification Experiments](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping#inertialmod)  
+
 -[Multiple Block Gripper](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping)  
 --[Control (1-Block)](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping#control)  
 --[Tuned](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping#tuned)  
