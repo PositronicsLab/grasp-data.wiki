@@ -26,7 +26,7 @@ For the multiple block grasp scenario, we modeled a simple manipulator consistin
 
 The object to be grasped was modeled as a simple cube with equal dimensions of 100mm. The mass of the object to be grasped was set to 1 kg, and its inertial tensor was derived from a box with given dimensions and mass.  
 
-In our experiments, we varied the number of grasping objects from one to eleven and compared the performance of ODE, Bullet, and DART using the [metric](https://github.com/semajrolyat/reveal-scenarios/wiki/Metric).
+In our experiments, we varied the number of grasping objects from one to eleven and compared the performance of ODE, Bullet, and DART using the [metric](https://github.com/semajrolyat/reveal-scenarios/wiki/Overview#metric).
 
 ==========================
 <a name="experiments" href="#"></a>
