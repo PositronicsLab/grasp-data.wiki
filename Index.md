@@ -1,5 +1,5 @@
 [Overview](https://github.com/semajrolyat/reveal-scenarios/wiki/Overview)  
--[Metric](https://github.com/semajrolyat/reveal-scenarios/wiki/Metric)  
+-[Metric](https://github.com/semajrolyat/reveal-scenarios/wiki/Overview#metric)  
 [Scenarios](https://github.com/semajrolyat/reveal-scenarios/wiki/Scenarios)  
 -[Industrial Arm Grasping](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping)  
 --[Control](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping#control)  
