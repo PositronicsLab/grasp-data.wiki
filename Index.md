@@ -4,7 +4,7 @@ Overview
 
 -[Scenarios](https://github.com/semajrolyat/reveal-scenarios/wiki/Scenarios)
 
--Industrial Arm Grasping
+-[Industrial Arm Grasping](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping)
 
 --Control
 
@@ -14,7 +14,7 @@ Overview
 
 --Primitive\Tessellation Experiments
 
--Multiple Block Grasping
+-[Multiple Block Gripper](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping)
 
 --Control
 
