@@ -1,9 +1,5 @@
 We present two scenarios to evaluate the performance of dynamics engines, an industrial arm grasping scenario and a multiple block grasping scenario.  Within each scenario, we formulated a number of experiments to compare the strengths and weaknesses of each dynamics engine and to determine where those engines break down.
 
-==========================
-
-### Table of Contents  
-
 [Industrial Arm Grasping](#industrialarm)  
 [Multiple Block Grasping](#multipleblock)  
 
