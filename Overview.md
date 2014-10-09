@@ -80,7 +80,7 @@ We present two scenarios to evaluate the performance of dynamics engines, an ind
 
 ==========================
 <a name="industrialarm" href="#"></a>
-### Industrial Arm Grasping
+#### Industrial Arm Grasping
 
 [![Industrial Arm](https://github.com/semajrolyat/reveal-scenarios/wiki/images/industrial_arm.png "UR10 Arm with Schunk MPG-80 hand")](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping)
 
@@ -88,7 +88,7 @@ For the [Industrial Arm Grasping](https://github.com/semajrolyat/reveal-scenario
 
 ==========================
 <a name="multipleblock" href="#"></a>
-### Multiple Block Grasping
+#### Multiple Block Grasping
 
 [![Multiple Block Grasping](https://github.com/semajrolyat/reveal-scenarios/wiki/images/multiblock.png "Multiple Block Grasping")](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping)
 
