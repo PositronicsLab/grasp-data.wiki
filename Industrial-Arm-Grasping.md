@@ -6,6 +6,7 @@
 -[Tuned](#tuned)  
 -['Infinite' μ](#infinitemu)  
 -[Primitive/Tessellation](#tessellation)  
+-[Inertial Modification](#inertialmod)  
 
 ==========================
 <a name="scenario" href="#"></a>
@@ -41,6 +42,11 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 ==========================
 
 <a name="tessellation" href="#"></a>
-#### Primitive\Tessellation Experiments
+#### Primitive\Tessellation
+
+==========================
+
+<a name="inertialmod" href="#"></a>
+#### Inertial Modification
 
 ==========================
