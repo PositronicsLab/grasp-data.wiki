@@ -37,6 +37,10 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 <a name="control" href="#"></a>
 #### Control (1-Block)
 
+![1-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-01-block.png "1-Block Grasp (High Friction)")
+
+![1-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-01-block.png "1-Block Grasp ('Infinite' Friction)")
+
 ==========================
 
 <a name="tuned" href="#"></a>
