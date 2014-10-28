@@ -29,6 +29,10 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 <a name="control" href="#"></a>
 #### Control
 
+![Primitive Block/Primitive Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry (High Friction)")
+
+![Primitive Block/Primitive Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry ('Infinite' Friction)")
+
 ==========================
 
 <a name="tuned" href="#"></a>
@@ -44,9 +48,41 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 <a name="tessellation" href="#"></a>
 #### Primitive\Tessellation
 
+![Polygonal Block/Primitive Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-polygonalblock.png "Polygonal Block/Primitive Hand Collision Geometry (High Friction)")
+
+![Polygonal Block/Primitive Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-polygonalblock.png "Polygonal Block/Primitive Hand Collision Geometry ('Infinite' Friction)")
+
+![Primitive Block/Polygonal Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-polygonalhand.png "Primitive Block/Polygonal Hand Collision Geometry (High Friction)")
+
+![Primitive Block/Polygonal Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-polygonalhand.png "Primitive Block/Polygonal Hand Collision Geometry ('Infinite' Friction)")
+
+![Polygonal Block/Polygonal Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-polygonalall.png "Polygonal Block/Polygonal Hand Collision Geometry (High Friction)")
+
+![Polygonal Block/Polygonal Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-polygonalall.png "Polygonal Block/Polygonal Hand Collision Geometry ('Infinite' Friction)")
+
 ==========================
 
 <a name="inertialmod" href="#"></a>
 #### Inertial Modification
+
+![Inertial 1/1 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_1x.png "Inertial 1/1 Modification (High Friction)")
+
+![Inertial 1/1 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_1x.png "Inertial 1/1 Modification ('Infinite' Friction)")
+
+![Inertial 1/2 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_2x.png "Inertial 1/2 Modification (High Friction)")
+
+![Inertial 1/2 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_2x.png "Inertial 1/2 Modification ('Infinite' Friction)")
+
+![Inertial 1/3 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_3x.png "Inertial 1/3 Modification (High Friction)")
+
+![Inertial 1/3 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_3x.png "Inertial 1/3 Modification ('Infinite' Friction)")
+
+![Inertial 1/4 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_4x.png "Inertial 1/4 Modification (High Friction)")
+
+![Inertial 1/4 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_4x.png "Inertial 1/4 Modification ('Infinite' Friction)")
+
+![Inertial 1/10 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_10x.png "Inertial 1/10 Modification (High Friction)")
+
+![Inertial 1/10 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_10x.png "Inertial 1/10 Modification ('Infinite' Friction)")
 
 ==========================
