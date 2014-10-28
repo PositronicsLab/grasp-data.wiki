@@ -81,8 +81,4 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 
 ![Inertial 1/4 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_4x.png "Inertial 1/4 Modification ('Infinite' Friction)")
 
-![Inertial 1/10 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_10x.png "Inertial 1/10 Modification (High Friction)")
-
-![Inertial 1/10 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_10x.png "Inertial 1/10 Modification ('Infinite' Friction)")
-
 ==========================
