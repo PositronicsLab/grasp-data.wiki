@@ -17,15 +17,15 @@ The experimental controls used realistic inertial values for all simulated
 models and primitive geometric boxes to model the grippers and grasped 
 objects.
 
-\subsection{Industrial robot grasping examples}
+### Industrial robot grasping examples
 To assess multiple points of comparison, we varied the collision geometry of both the grippers and the grasped object, and we varied the inertial properties of the arm.
  
-\subsubsection{Varying geometric types}
+#### Varying geometric types
 In addition to the establishing performance for the experimental controls that used only primitive geometric types, we ran experiments where we substituted polygonal collision meshes for contacting surfaces.  This battery of experiments included substituting a tessellated mesh for the grasped object, substituting a tessellated mesh for the grippers, and substituting tessellated meshes for both the grippers and the grasped object. We wished to test the
 hypothesis that triangle-mesh based geometries could cause contact data to
 be determined incorrectly, thereby causing grasp failure. 
 
-\subsubsection{Varying inertial properties}
+#### Varying inertial properties
 We ran an experiment that varyied the inertial properties of the links of the robot
 arm (where present) and gripper. We assigned the shoulder link a mass of 1kg and inertia matrix of identity.  Each subsequent link in the chain would have its inertial
 properties scaled geometrically (\emph{i.e.}, the second link would be scaled
@@ -35,7 +35,7 @@ better or worse conditioning of the manipulator inertia matrix\footnote{Although
 the conditioning of that matrix should yield a measure of numerical stability.}
 could improve or worsen grasping performance. We based this hypothesis on work of Featherstone~\cite{Featherstone:2004sb} that showed that the condition number of this matrix grows up to $O(n^4)$ in the number of links in a robot and is also dependent on variations in link inertia (among other factors). 
 
-\subsection{Multiple block grasping example}
+### Multiple block grasping example
 The multiple block grasping experiment was assessed on differing numbers of
 blocks (one to 11) in the grasp. The hypothesis behind this experiment is that
 more blocks require more iterations in the iterative solvers to sustain
