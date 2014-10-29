@@ -20,7 +20,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 
 ==========================
 <a name="experiments" href="#"></a>
-### Experiments
+### Experimental Results
 
 ==========================
 
