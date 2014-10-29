@@ -1,21 +1,10 @@
 Welcome to the reveal-scenarios wiki!
 
-we tested each simulation with a (unrealistically) high coefficient of friction ($\mu = 100$) and ``infinite'' friction ($\mu = 10^8$). Ideally, we
-would have only assessed the infinite friction case (allowing us to remove
-normal slip due to Coulomb friction as a point of faiure), but we were concerned
-that the inclusion of the friction coefficient in the LCP matrix (see~\cite{Anitescu:1997} for this matrix) could affect numerical stability on the direct LCP solvers.
+we tested each simulation with a (unrealistically) high coefficient of friction (\(\mu = 100\)) and “infinite” friction (\(\mu = 10^8\)). Ideally, we would have only assessed the infinite friction case (allowing us to remove normal slip due to Coulomb friction as a point of faiure), but we were concerned that the inclusion of the friction coefficient in the LCP matrix (see  for this matrix) could affect numerical stability on the direct LCP solvers.
 
-The experimental controls consisted of each of the three simulators (four in the case of
-the multi-block expeirment) listed previously using \Gazebo's default 
-parameters. While we believe that it is possible to improve on these parameters
-significantly for this task, we wished to establish a baseline of performance.
-\Gazebo's default parameters have been determined using domain knowledge to 
-maximize performance (speed and accuracy) over numerous simulation models
-and environments. 
+The experimental controls consisted of each of the three simulators (four in the case of the multi-block expeirment) listed previously using ’s default parameters. While we believe that it is possible to improve on these parameters significantly for this task, we wished to establish a baseline of performance. ’s default parameters have been determined using domain knowledge to maximize performance (speed and accuracy) over numerous simulation models and environments.
 
-The experimental controls used realistic inertial values for all simulated
-models and primitive geometric boxes to model the grippers and grasped 
-objects.
+The experimental controls used realistic inertial values for all simulated models and primitive geometric boxes to model the grippers and grasped objects.
 
 ### Industrial robot grasping examples
 To assess multiple points of comparison, we varied the collision geometry of both the grippers and the grasped object, and we varied the inertial properties of the arm.
