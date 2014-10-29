@@ -28,7 +28,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 ==========================
 <a name="experiments" href="#"></a>
-### Experiments
+### Experimental Results
 
 ==========================
 
