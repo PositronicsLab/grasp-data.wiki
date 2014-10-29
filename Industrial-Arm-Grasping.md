@@ -29,16 +29,21 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 
 ![Primitive Block/Primitive Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry (High Friction)")
 
-<center>
-Dynamics | Sim Time | Real Time
------------- | ------------ | -------------
-ODE (default) | 2.249 | 2.25283 
-ODE (tuned) | 14.382 | 30.0147 
-DART (default) | 33.35 | 33.5573 
-Bullet (default) | 8.505 | 8.53675 
-</center>
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 2.249 | 2.25283 |
+| ODE (tuned) | 14.382 | 30.0147 |
+| DART (default) | 33.35 | 33.5573 |
+| Bullet (default) | 8.505 | 8.53675 |
 
 ![Primitive Block/Primitive Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry ('Infinite' Friction)")
+
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 1.852 | 1.85148 |
+| ODE (tuned) | 14.499 | 27.7441 |
+| DART (default) | 43.673 | 44.0366 |
+| Bullet (default) | 13.374 | 13.4436 |
 
 ==========================
 
@@ -47,15 +52,57 @@ Bullet (default) | 8.505 | 8.53675
 
 ![Polygonal Block/Primitive Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-polygonalblock.png "Polygonal Block/Primitive Hand Collision Geometry (High Friction)")
 
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 1.656 | 1.65904 |
+| ODE (tuned) | 1.656 | 2.59754 |
+| DART (default) | NA | NA |
+| Bullet (default) | NA | NA |
+
 ![Polygonal Block/Primitive Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-polygonalblock.png "Polygonal Block/Primitive Hand Collision Geometry ('Infinite' Friction)")
+
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 1.656 | 1.65687 |
+| ODE (tuned) | 1.656 | 2.64722 |
+| DART (default) | NA | NA |
+| Bullet (default) | NA | NA |
 
 ![Primitive Block/Polygonal Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-polygonalhand.png "Primitive Block/Polygonal Hand Collision Geometry (High Friction)")
 
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 19.839 | 19.9434 |
+| ODE (tuned) | 4.148 | 9.20683 |
+| DART (default) | 100 | 118.716 |
+| Bullet (default) | 0.718 | 13.943 |
+
 ![Primitive Block/Polygonal Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-polygonalhand.png "Primitive Block/Polygonal Hand Collision Geometry ('Infinite' Friction)")
+
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 11.249 | 11.2861 |
+| ODE (tuned) | 4.119 | 9.1931 |
+| DART (default) | 99.321 | 116.578 |
+| Bullet (default) | 0.618 | 12.0107 |
 
 ![Polygonal Block/Polygonal Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-polygonalall.png "Polygonal Block/Polygonal Hand Collision Geometry (High Friction)")
 
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 1.656 | 1.66013 |
+| ODE (tuned) | 1.656 | 2.67976 |
+| DART (default) | NA | NA |
+| Bullet (default) | NA | NA |
+
 ![Polygonal Block/Polygonal Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-polygonalall.png "Polygonal Block/Polygonal Hand Collision Geometry ('Infinite' Friction)")
+
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 1.656 | 1.657 |
+| ODE (tuned) | 1.656 | 2.69536 |
+| DART (default) | NA | NA |
+| Bullet (default) | NA | NA |
 
 ==========================
 
@@ -64,18 +111,74 @@ Bullet (default) | 8.505 | 8.53675
 
 ![Inertial 1/1 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_1x.png "Inertial 1/1 Modification (High Friction)")
 
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 11.419 | 11.4851 |
+| ODE (tuned) | 100 | 187.913 |
+| DART (default) | 100 | 100.596 |
+| Bullet (default) | 0.702 | 13.7842 |
+
 ![Inertial 1/1 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_1x.png "Inertial 1/1 Modification ('Infinite' Friction)")
+
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 14.873 | 14.9174 |
+| ODE (tuned) | 100 | 182.079 |
+| DART (default) | 63.572 | 63.8316 |
+| Bullet (default) | 0.715 | 13.7165 |
 
 ![Inertial 1/2 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_2x.png "Inertial 1/2 Modification (High Friction)")
 
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 1.533 | 1.54477 |
+| ODE (tuned) | 1.681 | 2.68096 |
+| DART (default) | 20.946 | 21.1052 |
+| Bullet (default) | 1.023 | 19.6004 |
+
 ![Inertial 1/2 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_2x.png "Inertial 1/2 Modification ('Infinite' Friction)")
+
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 1.533 | 1.53322 |
+| ODE (tuned) | 1.728 | 2.77965 |
+| DART (default) | 31.152 | 31.2837 |
+| Bullet (default) | 0.155 | 2.97533 |
 
 ![Inertial 1/3 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_3x.png "Inertial 1/3 Modification (High Friction)")
 
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 1.537 | 1.53907 |
+| ODE (tuned) | 1.688 | 2.80886 |
+| DART (default) | 1.489 | 1.49198 |
+| Bullet (default) | NA | NA |
+
 ![Inertial 1/3 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_3x.png "Inertial 1/3 Modification ('Infinite' Friction)")
+
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 1.537 | 1.53924 |
+| ODE (tuned) | 1.783 | 2.92318 |
+| DART (default) | 1.486 | 1.49032 |
+| Bullet (default) | 3.117 | 3.12313 |
 
 ![Inertial 1/4 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_4x.png "Inertial 1/4 Modification (High Friction)")
 
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 0.002 | NA |
+| ODE (tuned) | 0.002 | NA |
+| DART (default) | 0.002 | NA |
+| Bullet (default) | NA | NA |
+
 ![Inertial 1/4 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_4x.png "Inertial 1/4 Modification ('Infinite' Friction)")
+
+| Dynamics | Total Sim Time (s) | Total Real Time (s) |
+|------------|------------|-------------|
+| ODE (default) | 0.002 | NA |
+| ODE (tuned) | 0.002 | NA |
+| DART (default) | 0.002 | NA |
+| Bullet (default) | 0.161 | 3.09429 |
 
 ==========================
