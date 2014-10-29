@@ -8,7 +8,7 @@ The experimental controls consisted of each of the three simulators (four in the
 
 The experimental controls used realistic inertial values for all simulated models and primitive geometric boxes to model the grippers and grasped objects.
 
-_Addendum_ We followed up the initial run of experiments with an additional run of the ode trials using a tuned set of parameters.  The results have been updated to reflect both the 'default' ode performance and the 'tuned' ode performance.
+_Addendum_: We followed up the initial run of experiments with an additional run of the ode trials using a tuned set of parameters.  The results have been updated to reflect both the 'default' ode performance and the 'tuned' ode performance.
 
 ### Industrial robot grasping examples
 To assess multiple points of comparison, we varied the collision geometry of both the grippers and the grasped object, and we varied the inertial properties of the arm.
