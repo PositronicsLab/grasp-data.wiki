@@ -3,8 +3,6 @@
 [Scenario](#scenario)  
 [Experiments](#experiments)  
 -[Control (1-Block)](#control)  
--[Tuned](#tuned)  
--['Infinite' μ](#infinitemu)  
 -[2-Block](#2block)  
 -[3-Block](#3block)  
 -[4-Block](#4block)  
@@ -40,16 +38,6 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 ![1-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-01-block.png "1-Block Grasp (High Friction)")
 
 ![1-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-01-block.png "1-Block Grasp ('Infinite' Friction)")
-
-==========================
-
-<a name="tuned" href="#"></a>
-#### Tuned
-
-==========================
-
-<a name="infinitemu" href="#"></a>
-#### 'Infinite' μ
 
 ==========================
 
