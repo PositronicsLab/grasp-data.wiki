@@ -3,8 +3,6 @@
 [Scenario](#scenario)  
 [Experiments](#experiments)  
 -[Control](#control)  
--[Tuned](#tuned)  
--['Infinite' μ](#infinitemu)  
 -[Primitive/Tessellation](#tessellation)  
 -[Inertial Modification](#inertialmod)  
 
@@ -32,16 +30,6 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 ![Primitive Block/Primitive Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry (High Friction)")
 
 ![Primitive Block/Primitive Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry ('Infinite' Friction)")
-
-==========================
-
-<a name="tuned" href="#"></a>
-#### Tuned
-
-==========================
-
-<a name="infinitemu" href="#"></a>
-#### 'Infinite' μ
 
 ==========================
 
