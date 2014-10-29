@@ -29,12 +29,14 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 
 ![Primitive Block/Primitive Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry (High Friction)")
 
+<center>
 Dynamics | Sim Time | Real Time
 ------------ | ------------ | -------------
 ODE (default) | 2.249 | 2.25283 
 ODE (tuned) | 14.382 | 30.0147 
 DART (default) | 33.35 | 33.5573 
 Bullet (default) | 8.505 | 8.53675 
+</center>
 
 ![Primitive Block/Primitive Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry ('Infinite' Friction)")
 
