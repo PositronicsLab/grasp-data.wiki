@@ -2,7 +2,7 @@ Welcome to the reveal-scenarios wiki!
 
 we tested each simulation with a (unrealistically) high coefficient of friction (μ = 100) and “infinite” friction (μ = 10^8). Ideally, we would have only assessed the infinite friction case (allowing us to remove normal slip due to Coulomb friction as a point of faiure), but we were concerned that the inclusion of the friction coefficient in the LCP matrix (see  for this matrix) could affect numerical stability on the direct LCP solvers.
 
-The experimental controls consisted of each of the three simulators (four in the case of the multi-block expeirment) listed previously using ’s default parameters. While we believe that it is possible to improve on these parameters significantly for this task, we wished to establish a baseline of performance. ’s default parameters have been determined using domain knowledge to maximize performance (speed and accuracy) over numerous simulation models and environments.
+The experimental controls consisted of each of the three simulators (four in the case of the multi-block expeirment) listed previously using GAZEBO’s default parameters. While we believe that it is possible to improve on these parameters significantly for this task, we wished to establish a baseline of performance. GAZEBO’s default parameters have been determined using domain knowledge to maximize performance (speed and accuracy) over numerous simulation models and environments.
 
 The experimental controls used realistic inertial values for all simulated models and primitive geometric boxes to model the grippers and grasped objects.
 
@@ -17,8 +17,8 @@ be determined incorrectly, thereby causing grasp failure.
 #### Varying inertial properties
 We ran an experiment that varyied the inertial properties of the links of the robot
 arm (where present) and gripper. We assigned the shoulder link a mass of 1kg and inertia matrix of identity.  Each subsequent link in the chain would have its inertial
-properties scaled geometrically (\emph{i.e.}, the second link would be scaled
-by $1/x$, the third link would be scaled by $1/x^2$, \emph{etc.}) We experimented
+properties scaled geometrically (_i.e._, the second link would be scaled
+by 1/x, the third link would be scaled by 1/x^2, _etc._) We experimented
 with scaling factors between 1.0 and 10.0. This experiment aimed to test the hypothesis that
 better or worse conditioning of the manipulator inertia matrix\footnote{Although such a matrix is not explicitly constructed within most of these simulators,
 the conditioning of that matrix should yield a measure of numerical stability.}
