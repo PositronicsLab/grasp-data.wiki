@@ -1,5 +1,3 @@
-Welcome to the reveal-scenarios wiki!
-
 ## EXPERIMENTS
 
 We tested each simulation with a (unrealistically) high coefficient of friction (μ = 100) and “infinite” friction (μ = 10<sup>8</sup>). Ideally, we would have only assessed the infinite friction case (allowing us to remove normal slip due to Coulomb friction as a point of faiure), but we were concerned that the inclusion of the friction coefficient in the LCP matrix (see  for this matrix) could affect numerical stability on the direct LCP solvers.
