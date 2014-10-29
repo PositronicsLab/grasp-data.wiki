@@ -22,7 +22,6 @@ We ran an experiment that varied the inertial properties of the links of the rob
 ### Multiple block grasping example
 The multiple block grasping experiment was assessed on differing numbers of blocks (one to eleven) in the grasp. The hypothesis behind this experiment is that more blocks require more iterations in the iterative solvers to sustain grasping. It is well known that numerical robustness of pivoting solvers decreases with increasing numbers of variables: rounding errors from the pivoting errors accumulate and can cause failure. Varying the number of blocks should demonstrate points of failures in the two solvers.
 
-## FOOTNOTES
 ###### † Although such a matrix is not explicitly constructed within most of these simulators, the conditioning of that matrix should yield a measure of numerical stability.
 
 ## REFERENCES
