@@ -1,3 +1,4 @@
+## RESULTS
 Plots of control performance for the industrial arm and multi-block performance are depicted in Figures~\ref{fig:control:arm} and~\ref{fig:control:multi-block}.
 
 ![Primitive Block/Primitive Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry (High Friction)")
