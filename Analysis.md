@@ -1,4 +1,4 @@
-_**Addendum**_: We followed up the initial experimentation with an additional run of the ode trials using a tuned set of parameters.  The analysis has been updated to include the new data.
+_**Addendum**_: We followed up the initial experimentation with an additional run of ode trials using a tuned set of parameters.  The analysis has been updated to include the new data.
 
 ## RESULTS
 Plots of control performance for the industrial arm and multi-block performance are depicted in Figures 1 and 2.
