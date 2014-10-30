@@ -296,5 +296,6 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 ==========================
 
+[Metric](https://github.com/semajrolyat/reveal-scenarios/wiki/Overview#metric)  
 [Industrial Arm Grasping](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping)  
 [Anaylsis](https://github.com/semajrolyat/reveal-scenarios/wiki/Analysis)  
