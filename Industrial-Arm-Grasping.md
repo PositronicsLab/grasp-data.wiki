@@ -223,3 +223,5 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 **Note**: For all engines with the 1/10 inertia formulation, the dynamics engines crashed and no data was generated. 
 
 ==========================
+
+[Multiple Block Gripper Experiments](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping)  
