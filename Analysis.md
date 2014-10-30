@@ -1,7 +1,7 @@
 _**Addendum**_: We followed up the initial experimentation with an additional run of ode trials using a tuned set of parameters.  The analysis has been updated to include the new data.
 
 ## RESULTS
-Plots of control performance for the industrial arm and multi-block performance are depicted in Figures 1 and 2.
+Plots of control performance for the [Industrial Arm Grasping](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping) and [Multiple Block Grasping](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping) performance are depicted in Figures 1 and 2.
 
 <table><tr><td>
 <img src="https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-primitiveall.png" />
