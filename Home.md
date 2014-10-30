@@ -24,3 +24,7 @@ The multiple block grasping experiment was assessed on differing numbers of bloc
 
 ## REFERENCES
 ##### Featherstone R., "An empirical study of the joint space inertia matrix", _The International Journal of Robotics Research_, 2004
+
+================
+[Industrial Arm Grasping Experiments](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping)  
+[Multiple Block Grasping Experiments](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping)  
