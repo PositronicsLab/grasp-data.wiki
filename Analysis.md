@@ -4,19 +4,19 @@ Plots of control performance for the industrial arm and multi-block performance 
 <table><tr><td>
 <img src="https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-primitiveall.png" />
 </td></tr><tr><td>
-Figure 1 - Metric performance for the  industrial arm grasping experimental control over three simulators (ODE, BULLET, and DART). BULLET becomes unstable immediately. ODE is able to maintain a stable grasp for nearly a second of virtual time. DART is able to maintain a stable grasp for nearly 35 seconds.
+<i>Figure 1</i> - Metric performance for the  industrial arm grasping experimental control over three simulators (ODE, BULLET, and DART). BULLET becomes unstable immediately. ODE is able to maintain a stable grasp for nearly a second of virtual time. DART is able to maintain a stable grasp for nearly 35 seconds.
 </td></tr></table>
 
 <table><tr><td>
 <img src="https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-01-block.png" />
 </td></tr><tr><td>
-Figure 2 - Metric performance for the  multi-block grasping experimental control (using a single block) over three simulators (ODE, BULLET, and DART). BULLET becomes unstable immediately. DART exhibits a concerning discontinuity in performance, but generally is able to maintain a grasp for the length of the experiment. ODE maintains a stable grasp.
+<i>Figure 2</i> - Metric performance for the  multi-block grasping experimental control (using a single block) over three simulators (ODE, BULLET, and DART). BULLET becomes unstable immediately. DART exhibits a concerning discontinuity in performance, but generally is able to maintain a grasp for the length of the experiment. ODE maintains a stable grasp.
 </td></tr></table>
 
 <table><tr><td>
 <img src="https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-primitiveall.png" />
 </td></tr><tr><td>
-Figure 3 - Metric performance for the  multi-block grasping experiment (using a single block) and very high friction value over three simulators (ODE, BULLET, and DART). Performance appears identical to the high friction control.
+<i>Figure 3</i> - Metric performance for the  multi-block grasping experiment (using a single block) and very high friction value over three simulators (ODE, BULLET, and DART). Performance appears identical to the high friction control.
 </td></tr></table>
 
 We analyzed the resulting data toward answering
