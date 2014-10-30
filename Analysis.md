@@ -23,7 +23,7 @@ We analyzed the resulting data toward answering
 the following questions:
 
 **Do very high friction coefficients yield less stable simulations?**
-These experiments (and Figure~\ref{fig:multi-block-himu}) indicate that high friction coefficients (10<sup>8</sup>) do not affect the stability of the simulations. This result is likely due to simulations with direct solvers using particular formulations of the contact model on cases of infinite friction; ODE's user manual seems to indicate as such. 
+These experiments (and Figure 3) indicate that high friction coefficients (10<sup>8</sup>) do not affect the stability of the simulations. This result is likely due to simulations with direct solvers using particular formulations of the contact model on cases of infinite friction; ODE's user manual seems to indicate as such. 
 
 **How important is varying inertia to performing the task?**
 Using unit mass and inertia yields significantly better performance than the control (realistic inertias). Any integer scaling factor reduces the performance significantly worse than the control. These results indicate that simulation users must take care in setting inertial values.
