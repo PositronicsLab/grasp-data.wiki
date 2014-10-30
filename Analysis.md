@@ -39,3 +39,6 @@ DART tends to outperform ODE with default values according to our metric, which 
 ## CONCLUSIONS
 Our experiments results make clear that analyzing grasp failures in simulation is not a trivial problem. The numerous design decisions that go into building a software library for rigid body simulation clearly yield effects that are hard to tease apart. Nevertheless, we were able to identify both variables that can improve performance and a good metric for evaluating performance of sustained grasping. We plan for our experiments to be the beginning of a comprehensive effort to evaluate performance of simulated grasping for the field of simulation as a whole, and we hope to give roboticists necessary information before investing time into adopting a particular simulation library. 
 
+======================
+
+[Index](https://github.com/semajrolyat/reveal-scenarios/wiki/Index)
