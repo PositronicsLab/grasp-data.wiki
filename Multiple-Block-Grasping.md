@@ -34,7 +34,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 <a name="control" href="#"></a>
 #### Control (1-Block)
-
+##### High Friction
 ![1-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-01-block.png "1-Block Grasp (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -44,6 +44,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 | DART (default) | 100 | 100.613 |
 | Bullet (default) | 1.015 | 1.01901 |
 
+##### 'Infinite' Friction
 ![1-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-01-block.png "1-Block Grasp ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -57,7 +58,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 <a name="2block" href="#"></a>
 #### 2-Block
-
+##### High Friction
 ![2-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-02-block.png "2-Block Grasp (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -67,6 +68,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 | DART (default) | 100 | 100.75 |
 | Bullet (default) | 3.249 | 3.26113 |
 
+##### 'Infinite' Friction
 ![2-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-02-block.png "2-Block Grasp ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -80,7 +82,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 <a name="3block" href="#"></a>
 #### 3-Block
-
+##### High Friction
 ![3-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-03-block.png "3-Block Grasp (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -90,6 +92,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 | DART (default) | 100 | 101.11 |
 | Bullet (default) | 2.273 | 2.27915 |
 
+##### 'Infinite' Friction
 ![3-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-03-block.png "3-Block Grasp ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -103,7 +106,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 <a name="4block" href="#"></a>
 #### 4-Block
-
+##### High Friction
 ![4-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-04-block.png "4-Block Grasp (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -113,6 +116,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 | DART (default) | 100 | 115.863 |
 | Bullet (default) | 3.169 | 3.18532 |
 
+##### 'Infinite' Friction
 ![4-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-04-block.png "4-Block Grasp ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -126,7 +130,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 <a name="5block" href="#"></a>
 #### 5-Block
-
+##### High Friction
 ![5-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-05-block.png "5-Block Grasp (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -136,6 +140,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 | DART (default) | 100 | 156.848 |
 | Bullet (default) | 4.549 | 4.47068 |
 
+##### 'Infinite' Friction
 ![5-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-05-block.png "5-Block Grasp ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -149,7 +154,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 <a name="6block" href="#"></a>
 #### 6-Block
-
+##### High Friction
 ![6-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-06-block.png "6-Block Grasp (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -159,6 +164,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 | DART (default) | 100 | 226.561 |
 | Bullet (default) | 4.422 | 4.45291 |
 
+##### 'Infinite' Friction
 ![6-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-06-block.png "6-Block Grasp ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -172,7 +178,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 <a name="7block" href="#"></a>
 #### 7-Block
-
+##### High Friction
 ![7-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-07-block.png "7-Block Grasp (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -182,6 +188,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 | DART (default) | 100 | 285.053 |
 | Bullet (default) | 5.872 | 5.90848 |
 
+##### 'Infinite' Friction
 ![7-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-07-block.png "7-Block Grasp ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -195,7 +202,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 <a name="8block" href="#"></a>
 #### 8-Block
-
+##### High Friction
 ![8-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-08-block.png "8-Block Grasp (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -205,6 +212,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 | DART (default) | 100 | 356.06 |
 | Bullet (default) | 6.396 | 6.44961 |
 
+##### 'Infinite' Friction
 ![8-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-08-block.png "8-Block Grasp ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -218,7 +226,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 <a name="9block" href="#"></a>
 #### 9-Block
-
+##### High Friction
 ![9-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-09-block.png "9Block Grasp (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -228,6 +236,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 | DART (default) | 75.983 | 329.325 |
 | Bullet (default) | 6.684 | 6.73102 |
 
+##### 'Infinite' Friction
 ![9-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-09-block.png "9-Block Grasp ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -241,7 +250,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 <a name="10block" href="#"></a>
 #### 10-Block
-
+##### High Friction
 ![10-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-10-block.png "10-Block Grasp (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -251,6 +260,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 | DART (default) | 31.548 | 177.749 |
 | Bullet (default) | 7.226 | 7.28226 |
 
+##### 'Infinite' Friction
 ![10-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-10-block.png "10-Block Grasp ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -264,7 +274,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 
 <a name="11block" href="#"></a>
 #### 11-Block
-
+##### High Friction
 ![11-Block Grasp (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-11-block.png "11-Block Grasp (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -274,6 +284,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 | DART (default) | 30.096 | 198.967 |
 | Bullet (default) | 7.031 | 7.09887 |
 
+##### 'Infinite' Friction
 ![11-Block Grasp ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-11-block.png "11-Block Grasp ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
