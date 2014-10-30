@@ -6,13 +6,13 @@ Plots of control performance for the industrial arm and multi-block performance 
 <table><tr><td>
 <img src="https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-primitiveall.png" />
 </td></tr><tr><td>
-<i>Figure 1</i> - Metric performance for the  industrial arm grasping experimental control over three simulators (ODE, BULLET, and DART). BULLET becomes unstable immediately. ODE is able to maintain a stable grasp for nearly a second of virtual time. DART is able to maintain a stable grasp for nearly 35 seconds.
+<i>Figure 1</i> - Metric performance for the  industrial arm grasping experimental control over three simulators (ODE, BULLET, and DART). BULLET becomes unstable immediately. ODE with default parameters is able to maintain a stable grasp for approximately two seconds of virtual time and ODE with tuned parameters is able to maintain a stable grasp for approximately 14 seconds. DART is able to maintain a stable grasp for nearly 35 seconds.
 </td></tr></table>
 
 <table><tr><td>
 <img src="https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-01-block.png" />
 </td></tr><tr><td>
-<i>Figure 2</i> - Metric performance for the  multi-block grasping experimental control (using a single block) over three simulators (ODE, BULLET, and DART). BULLET becomes unstable immediately. DART exhibits a concerning discontinuity in performance, but generally is able to maintain a grasp for the length of the experiment. ODE maintains a stable grasp.
+<i>Figure 2</i> - Metric performance for the  multi-block grasping experimental control (using a single block) over three simulators (ODE, BULLET, and DART). BULLET becomes unstable immediately. DART exhibits a concerning discontinuity in performance, but generally is able to maintain a grasp for the length of the experiment. ODE maintains a stable grasp for both the default parameters and the tuned parameters.
 </td></tr></table>
 
 <table><tr><td>
