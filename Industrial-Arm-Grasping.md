@@ -1,4 +1,4 @@
-### Table of Contents  
+## Table of Contents  
 
 [Scenario](#scenario)  
 [Experiments](#experiments)  
@@ -8,7 +8,7 @@
 
 ==========================
 <a name="scenario" href="#"></a>
-### Scenario
+## Scenario
 
 ![Industrial Arm](https://github.com/semajrolyat/reveal-scenarios/wiki/images/industrial_arm.png "UR10 Arm with Schunk MPG-80 hand")
 
@@ -20,13 +20,13 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 
 ==========================
 <a name="experiments" href="#"></a>
-### Experimental Results
+## Experimental Results
 
 ==========================
 
 <a name="control" href="#"></a>
-#### Control
-
+### Control
+##### High Friction
 ![Primitive Block/Primitive Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -36,6 +36,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 33.35 | 33.5573 |
 | Bullet (default) | 8.505 | 8.53675 |
 
+##### 'Infinite' Friction
 ![Primitive Block/Primitive Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -48,8 +49,9 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 ==========================
 
 <a name="tessellation" href="#"></a>
-#### Primitive\Tessellation
-
+### Primitive\Tessellation
+#### Polygonal Block/Primitive Hand Collision Geometry
+##### High Friction
 ![Polygonal Block/Primitive Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-polygonalblock.png "Polygonal Block/Primitive Hand Collision Geometry (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -59,6 +61,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | NA | NA |
 | Bullet (default) | NA | NA |
 
+##### 'Infinite' Friction
 ![Polygonal Block/Primitive Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-polygonalblock.png "Polygonal Block/Primitive Hand Collision Geometry ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -68,6 +71,8 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | NA | NA |
 | Bullet (default) | NA | NA |
 
+#### Primitive Block/Polygonal Hand Collision Geometry
+##### High Friction
 ![Primitive Block/Polygonal Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-polygonalhand.png "Primitive Block/Polygonal Hand Collision Geometry (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -77,6 +82,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 100 | 118.716 |
 | Bullet (default) | 0.718 | 13.943 |
 
+##### 'Infinite' Friction
 ![Primitive Block/Polygonal Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-polygonalhand.png "Primitive Block/Polygonal Hand Collision Geometry ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -86,6 +92,8 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 99.321 | 116.578 |
 | Bullet (default) | 0.618 | 12.0107 |
 
+#### Polygonal Block/Polygonal Hand Collision Geometry
+##### High Friction
 ![Polygonal Block/Polygonal Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-polygonalall.png "Polygonal Block/Polygonal Hand Collision Geometry (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -95,6 +103,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | NA | NA |
 | Bullet (default) | NA | NA |
 
+##### 'Infinite' Friction
 ![Polygonal Block/Polygonal Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-polygonalall.png "Polygonal Block/Polygonal Hand Collision Geometry ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -107,8 +116,9 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 ==========================
 
 <a name="inertialmod" href="#"></a>
-#### Inertial Modification
-
+### Inertial Modification
+#### Identity Inertial Tensor
+##### High Friction
 ![Inertial 1/1 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_1x.png "Inertial 1/1 Modification (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -118,6 +128,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 100 | 100.596 |
 | Bullet (default) | 0.702 | 13.7842 |
 
+##### 'Infinite' Friction
 ![Inertial 1/1 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_1x.png "Inertial 1/1 Modification ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -127,6 +138,8 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 63.572 | 63.8316 |
 | Bullet (default) | 0.715 | 13.7165 |
 
+#### 1/2 Inertial Tensor
+##### High Friction
 ![Inertial 1/2 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_2x.png "Inertial 1/2 Modification (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -136,6 +149,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 20.946 | 21.1052 |
 | Bullet (default) | 1.023 | 19.6004 |
 
+##### 'Infinite' Friction
 ![Inertial 1/2 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_2x.png "Inertial 1/2 Modification ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -145,6 +159,8 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 31.152 | 31.2837 |
 | Bullet (default) | 0.155 | 2.97533 |
 
+#### 1/4 Inertial Tensor
+##### High Friction
 ![Inertial 1/3 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_3x.png "Inertial 1/3 Modification (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -154,6 +170,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 1.489 | 1.49198 |
 | Bullet (default) | NA | NA |
 
+##### 'Infinite' Friction
 ![Inertial 1/3 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_3x.png "Inertial 1/3 Modification ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -163,6 +180,8 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 1.486 | 1.49032 |
 | Bullet (default) | 3.117 | 3.12313 |
 
+#### 1/4 Inertial Tensor
+##### High Friction
 ![Inertial 1/4 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_4x.png "Inertial 1/4 Modification (High Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -172,6 +191,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 0.002 | NA |
 | Bullet (default) | NA | NA |
 
+##### 'Infinite' Friction
 ![Inertial 1/4 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_4x.png "Inertial 1/4 Modification ('Infinite' Friction)")
 
 | Dynamics | Total Sim Time (s) | Total Real Time (s) |
@@ -180,5 +200,9 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | ODE (tuned) | 0.002 | NA |
 | DART (default) | 0.002 | NA |
 | Bullet (default) | 0.161 | 3.09429 |
+
+#### 1/10 Inertial Tensor
+##### High Friction
+##### 'Infinite' Friction
 
 ==========================
