@@ -26,6 +26,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 
 <a name="control" href="#"></a>
 ### Control
+#### Primitive Block/Primitive Hand Collision Geometry & Standard Inertial Tensors
 ##### High Friction
 ![Primitive Block/Primitive Hand Collision Geometry (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-primitiveall.png "Primitive Block/Primitive Hand Collision Geometry (High Friction)")
 
