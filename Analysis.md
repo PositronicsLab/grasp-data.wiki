@@ -25,3 +25,7 @@ Both DART and BULLET "segfault" with tessellated geometry. ODE drops the grasped
 
 **Did a particular simulation library outperform others across the board?**
 DART tends to outperform ODE according to our metric, which may be due to the relatively small number of splitting method iterations (50) that is the default for GAZEBO. ODE is able to simulate all scenarios, even if does not always yield the highest performance; the library crashes less frequently than the other libraries.
+
+## CONCLUSIONS
+Our experiments results make clear that analyzing grasp failures in simulation is not a trivial problem. The numerous design decisions that go into building a software library for rigid body simulation clearly yield effects that are hard to tease apart. Nevertheless, we were able to identify both variables that can improve performance and a good metric for evaluating performance of sustained grasping. We plan for our experiments to be the beginning of a comprehensive effort to evaluate performance of simulated grasping for the field of simulation as a whole, and we hope to give roboticists necessary information before investing time into adopting a particular simulation library. 
+
