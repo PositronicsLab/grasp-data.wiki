@@ -224,5 +224,5 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 
 ==========================
 
-[Multiple Block Gripper Experiments](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping)  
+[Multiple Block Grasping Experiments](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping)  
 [Anaylsis](https://github.com/semajrolyat/reveal-scenarios/wiki/Analysis)  
