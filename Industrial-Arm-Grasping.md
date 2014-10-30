@@ -62,6 +62,8 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | NA | NA |
 | Bullet (default) | NA | NA |
 
+**Note**: NA is recorded for both DART and BULLET because they immediately crash and no data is captured from the simulation.
+
 ##### 'Infinite' Friction
 ![Polygonal Block/Primitive Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-polygonalblock.png "Polygonal Block/Primitive Hand Collision Geometry ('Infinite' Friction)")
 
@@ -71,6 +73,8 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | ODE (tuned) | 1.656 | 2.64722 |
 | DART (default) | NA | NA |
 | Bullet (default) | NA | NA |
+
+**Note**: NA is recorded for both DART and BULLET because they immediately crash and no data is captured from the simulation.
 
 #### Primitive Block/Polygonal Hand Collision Geometry
 ##### High Friction
@@ -104,6 +108,8 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | NA | NA |
 | Bullet (default) | NA | NA |
 
+**Note**: NA is recorded for both DART and BULLET because they immediately crash and no data is captured from the simulation.
+
 ##### 'Infinite' Friction
 ![Polygonal Block/Polygonal Hand Collision Geometry ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-polygonalall.png "Polygonal Block/Polygonal Hand Collision Geometry ('Infinite' Friction)")
 
@@ -114,11 +120,13 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | NA | NA |
 | Bullet (default) | NA | NA |
 
+**Note**: NA is recorded for both DART and BULLET because they immediately crash and no data is captured from the simulation.
+
 ==========================
 
 <a name="inertialmod" href="#"></a>
 ### Inertial Modification
-#### Identity Inertial Tensor
+#### Unit/Identity Inertia
 ##### High Friction
 ![Inertial 1/1 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_1x.png "Inertial 1/1 Modification (High Friction)")
 
@@ -139,7 +147,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 63.572 | 63.8316 |
 | Bullet (default) | 0.715 | 13.7165 |
 
-#### 1/2 Inertial Tensor
+#### 1/2 Inertia
 ##### High Friction
 ![Inertial 1/2 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_2x.png "Inertial 1/2 Modification (High Friction)")
 
@@ -160,7 +168,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 31.152 | 31.2837 |
 | Bullet (default) | 0.155 | 2.97533 |
 
-#### 1/4 Inertial Tensor
+#### 1/4 Inertia
 ##### High Friction
 ![Inertial 1/3 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_3x.png "Inertial 1/3 Modification (High Friction)")
 
@@ -170,6 +178,8 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | ODE (tuned) | 1.688 | 2.80886 |
 | DART (default) | 1.489 | 1.49198 |
 | Bullet (default) | NA | NA |
+
+**Note**: NA is recorded for BULLET because it immediately crashes and no data is captured from the simulation.
 
 ##### 'Infinite' Friction
 ![Inertial 1/3 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_3x.png "Inertial 1/3 Modification ('Infinite' Friction)")
@@ -181,7 +191,7 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 1.486 | 1.49032 |
 | Bullet (default) | 3.117 | 3.12313 |
 
-#### 1/4 Inertial Tensor
+#### 1/4 Inertia
 ##### High Friction
 ![Inertial 1/4 Modification (High Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-inertialmod_4x.png "Inertial 1/4 Modification (High Friction)")
 
@@ -191,6 +201,8 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | ODE (tuned) | 0.002 | NA |
 | DART (default) | 0.002 | NA |
 | Bullet (default) | NA | NA |
+
+**Note**: NA is recorded for all dynamics engines because they immediately crash and no data is captured from the simulation.
 
 ##### 'Infinite' Friction
 ![Inertial 1/4 Modification ('Infinite' Friction)](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-inertialmod_4x.png "Inertial 1/4 Modification ('Infinite' Friction)")
@@ -202,8 +214,12 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 | DART (default) | 0.002 | NA |
 | Bullet (default) | 0.161 | 3.09429 |
 
-#### 1/10 Inertial Tensor
+**Note**: NA is recorded for all dynamics engines except BULLET because they immediately crash and no data is captured from the simulation.  Even though BULLET doesn't immediately crash, no data is generated.
+
+#### 1/10 Inertia
 ##### High Friction
 ##### 'Infinite' Friction
+
+**Note**: For all engines with the 1/10 inertia, the dynamics engines crashed and no data was generated. 
 
 ==========================
