@@ -14,7 +14,7 @@ Metric performance for the  multi-block grasping experimental control (using a s
 </td></tr></table>
 
 <table><tr><td>
-<img src="https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-primitiveall.png />
+<img src="https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-primitiveall.png" />
 </td></tr><tr><td>
 Metric performance for the  multi-block grasping experiment (using a single block) and very high friction value over three simulators (ODE, BULLET, and DART). Performance appears identical to the high friction control.
 </td></tr></table>
