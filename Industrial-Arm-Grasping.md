@@ -220,6 +220,6 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 ##### High Friction
 ##### 'Infinite' Friction
 
-**Note**: For all engines with the 1/10 inertia, the dynamics engines crashed and no data was generated. 
+**Note**: For all engines with the 1/10 inertia formulation, the dynamics engines crashed and no data was generated. 
 
 ==========================
