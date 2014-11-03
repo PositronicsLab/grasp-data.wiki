@@ -227,3 +227,4 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 [Metric](https://github.com/semajrolyat/reveal-scenarios/wiki/Overview#metric)  
 [Multiple Block Grasping Experiments](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping)  
 [Anaylsis](https://github.com/semajrolyat/reveal-scenarios/wiki/Analysis)  
+[Videos](https://github.com/semajrolyat/reveal-scenarios/wiki/Videos)  
