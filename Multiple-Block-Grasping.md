@@ -30,7 +30,7 @@ In our experiments, we varied the number of grasping objects from one to eleven 
 <a name="experiments" href="#"></a>
 ## Experimental Results
 
-==========================
+**Note**: Videos of the results are available on the [Videos](https://github.com/semajrolyat/reveal-scenarios/wiki/Videos) page.
 
 <a name="control" href="#"></a>
 ### Control (1-Block)
