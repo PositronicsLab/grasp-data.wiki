@@ -1,3 +1,5 @@
+Videos from each experiment were generated automatically.  We produced a video from each experiment that successfully generated at least one frame.  We present the videos here because metrics sometimes do not always tell the whole story.
+
 ## Table of Contents
 [Bullet](#bullet)  
 -[Multiple Block Grasp](#bullet_multiblock)  
