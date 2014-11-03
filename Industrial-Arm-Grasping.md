@@ -22,8 +22,8 @@ The arm controller was designed to move the arm through randomized sinusoidal tr
 <a name="experiments" href="#"></a>
 ## Experimental Results
 
-**Note**: Videos of the results are available on the [Videos](https://github.com/semajrolyat/reveal-scenarios/wiki/Videos) page.
 ==========================
+**Note**: Videos of the results are available on the [Videos](https://github.com/semajrolyat/reveal-scenarios/wiki/Videos) page.
 
 <a name="control" href="#"></a>
 ### Control
