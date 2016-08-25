@@ -1,15 +1,15 @@
 _**Addendum**_: We followed up the initial experimentation with an additional run of ode trials using a tuned set of parameters.  The analysis has been updated to include the new data.
 
 ## RESULTS
-Plots of control performance for the [Industrial Arm Grasping](https://github.com/semajrolyat/reveal-scenarios/wiki/Industrial-Arm-Grasping) and [Multiple Block Grasping](https://github.com/semajrolyat/reveal-scenarios/wiki/Multiple-Block-Grasping) performance are depicted in Figures 1 and 2.
+Plots of control performance for the [Industrial Arm Grasping](https://github.com/PositronicsLab/grasp-data/wiki/Industrial-Arm-Grasping) and [Multiple Block Grasping](https://github.com/PositronicsLab/grasp-data/wiki/Multiple-Block-Grasping) performance are depicted in Figures 1 and 2.
 
-![](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-primitiveall.png)
+![](https://github.com/PositronicsLab/grasp-data/wiki/images/highfriction-primitiveall.png)
 <i>Figure 1</i> - Metric performance for the  industrial arm grasping experimental control over three simulators (ODE, BULLET, and DART). BULLET becomes unstable immediately. ODE with default parameters is able to maintain a stable grasp for approximately two seconds of virtual time and ODE with tuned parameters is able to maintain a stable grasp for approximately 14 seconds. DART is able to maintain a stable grasp for nearly 35 seconds.
 
-![](https://github.com/semajrolyat/reveal-scenarios/wiki/images/highfriction-01-block.png)
+![](https://github.com/PositronicsLab/grasp-data/wiki/images/highfriction-01-block.png)
 <i>Figure 2</i> - Metric performance for the  multi-block grasping experimental control (using a single block) over three simulators (ODE, BULLET, and DART). BULLET becomes unstable immediately. DART exhibits a concerning discontinuity in performance, but generally is able to maintain a grasp for the length of the experiment. ODE maintains a stable grasp for both the default parameters and the tuned parameters.
 
-![](https://github.com/semajrolyat/reveal-scenarios/wiki/images/veryhighfriction-primitiveall.png)
+![](https://github.com/PositronicsLab/grasp-data/wiki/images/veryhighfriction-primitiveall.png)
 <i>Figure 3</i> - Metric performance for the  multi-block grasping experiment (using a single block) and very high friction value over three simulators (ODE, BULLET, and DART). Performance appears identical to the high friction control.
 
 We analyzed the resulting data toward answering
@@ -29,4 +29,4 @@ DART tends to outperform ODE with default values according to our metric, which 
 
 ======================
 
-[Index](https://github.com/semajrolyat/reveal-scenarios/wiki/Index)
+[Index](https://github.com/PositronicsLab/grasp-data/wiki/Index)
